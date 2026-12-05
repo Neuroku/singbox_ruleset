@@ -1,0 +1,14 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "movenetworks.com",
+        "dishworld.com",
+        "sling.com",
+        "movetv.com",
+        "slinginternational.com"
+      ]
+    }
+  ],
+  "version": 2
+}

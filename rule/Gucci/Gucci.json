@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "gucci.cn",
+        "gucci.com",
+        "regiongold.com",
+        "guccitimeless.com",
+        "chimeforchange.org",
+        "guccimuseo.com"
+      ]
+    }
+  ],
+  "version": 2
+}

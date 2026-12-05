@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "pinterest.co.kr",
+        "pinimg.com",
+        "pinterest.it",
+        "pinterest.com",
+        "pinterest.pt",
+        "pinterest.dk",
+        "pinterest.de",
+        "pinterest.jp",
+        "pinterest.ph",
+        "pinterest.ch",
+        "pinterest.ru",
+        "pinterest.nz",
+        "pinterest.cl",
+        "pinterest.nl",
+        "pinterest.se",
+        "pinterest.es",
+        "pinterest.ie",
+        "pinterest.co.uk",
+        "pinterest.ca",
+        "pinterest.com.au",
+        "pinterest.com.mx",
+        "pinterest.at",
+        "pinterest.fr"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "eleme.com.cn",
+        "ele.to",
+        "elenet.me",
+        "elemecdn.cn",
+        "eleme.cn",
+        "xingxuanwaimai.com",
+        "fengniaopaotui.cn",
+        "ele.me",
+        "youcaishop.cn",
+        "xyzele.com",
+        "eleme.io",
+        "elemecdn.com",
+        "fengniaozhongbao.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

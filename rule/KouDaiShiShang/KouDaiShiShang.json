@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "weidian.cc",
+        "weidian.com",
+        "v5.cc",
+        "wdfangyi.com",
+        "weidian-inc.com",
+        "vdian.com",
+        "youshop02.com",
+        "bibikan.cn",
+        "weidian.cn",
+        "kou6ai.cn",
+        "geili.cn",
+        "weidianfans.com",
+        "geilicdn.com",
+        "koudai.cn",
+        "youshop01.com",
+        "youshop04.com",
+        "youshop03.com",
+        "91ruyu.com",
+        "fang.xin",
+        "koudai.com",
+        "fangxin.com",
+        "xihuan.com.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

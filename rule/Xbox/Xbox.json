@@ -1,0 +1,53 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "login.live.com",
+        "img-prod-cms-rt-microsoft-com.akamaized.net",
+        "store-images.s-microsoft.com",
+        "logincdn.msauth.net"
+      ],
+      "domain_suffix": [
+        "forzamotorsport.net",
+        "xboxgamestudios.com",
+        "xbox360.eu",
+        "xboxlive.com",
+        "xboxservice.com",
+        "xboxab.net",
+        "xbx.lv",
+        "callersbane.com",
+        "msgamestudios.com",
+        "renovacionxboxlive.com",
+        "minecraftshop.com",
+        "xbox360.com",
+        "forzaracingchampionship.com",
+        "tellmewhygame.com",
+        "gamepass.com",
+        "beth.games",
+        "xboxgamepass.com",
+        "xboxone.eu",
+        "xboxlive.cn",
+        "bethesda.net",
+        "xbox.org",
+        "xboxab.com",
+        "bethesdagamestudios.com",
+        "xboxstudios.com",
+        "xbox.com",
+        "xbox.eu",
+        "xboxservices.com",
+        "minecraft.net",
+        "xbox.co",
+        "xbox360.co",
+        "mojang.com",
+        "xboxone.com",
+        "orithegame.com",
+        "xbox360.org",
+        "bethsoft.com",
+        "xboxplayanywhere.com",
+        "forzarc.com",
+        "xboxone.co"
+      ]
+    }
+  ],
+  "version": 2
+}

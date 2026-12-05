@@ -1,0 +1,42 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "irisgw.com",
+        "danlanlove.cn",
+        "irisdt.net",
+        "blued.com",
+        "xiaogegelive.com",
+        "blue-city.com",
+        "danlanlove.com",
+        "bluedgames.cn",
+        "blued.gw-dv.net",
+        "ourbluecity.cn",
+        "bluedimg.com",
+        "ourbluecity.com",
+        "irisgw.net",
+        "danlancare.com",
+        "caihongqi.com",
+        "yijian-app.cn",
+        "danlancare.cn",
+        "xiaolanapp.com",
+        "bf99.com",
+        "fleeper.com",
+        "blued.cn",
+        "bldlive.com",
+        "irisdt.cn",
+        "xiaogegelive.cn",
+        "bluedimg.cn",
+        "bldimg.com",
+        "bluedgames.com",
+        "budimg.cn",
+        "irisdt.com",
+        "yijian-app.com",
+        "irisgw.cn",
+        "danlan.org",
+        "blued.cdn-gw-dv.net"
+      ]
+    }
+  ],
+  "version": 2
+}

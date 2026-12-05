@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "dingtalk.cn",
+        "dg-work.cn",
+        "dingtalk.net",
+        "dingding.xin",
+        "dingtalk.com.cn",
+        "dingtalkapps.com",
+        "laiwang.com",
+        "realapp.xin",
+        "dingtalk.com",
+        "lwurl.to",
+        "ddurl.to"
+      ]
+    }
+  ],
+  "version": 2
+}

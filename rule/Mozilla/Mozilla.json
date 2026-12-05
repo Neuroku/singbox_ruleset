@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "crates.io",
+        "seamonkey-project.org",
+        "mdn.mozillademos.org",
+        "mozilla.community",
+        "thunderbird.net",
+        "sentry.prod.mozaws.net",
+        "firefox.com.cn",
+        "firefoxusercontent.com",
+        "extensionworkshop.com",
+        "docs.rs",
+        "mozilla.org",
+        "mozilla.com",
+        "media.prod.mdn.mozit.cloud",
+        "pocket-image-cache.com",
+        "rustup.rs",
+        "mofoprod.net",
+        "getpocket.com",
+        "bugzilla.org",
+        "rust-lang.org",
+        "firefox.com",
+        "mozilla.net"
+      ]
+    }
+  ],
+  "version": 2
+}

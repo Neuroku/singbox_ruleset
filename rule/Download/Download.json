@@ -1,0 +1,49 @@
+{
+  "rules": [
+    {
+      "domain_keyword": [
+        "thunder",
+        "aria2",
+        "xlliveud",
+        "xunlei",
+        "yunpan"
+      ],
+      "domain_suffix": [
+        "qbittorrent.org"
+      ]
+    },
+    {
+      "process_name": [
+        "Transmission",
+        "qbittorrent.exe",
+        "NetTransport.exe",
+        "NetTransport",
+        "Thunder.exe",
+        "baidunetdisk.exe",
+        "BitComet.exe",
+        "BitComet_x64.exe",
+        "WebTorrentHelper",
+        "Weiyun",
+        "qbittorrent",
+        "WebTorrent.exe",
+        "DownloadService.exe",
+        "Transmission.exe",
+        "fdm.exe",
+        "WebTorrentHelper.exe",
+        "aria2c.exe",
+        "Thunder",
+        "WebTorrent",
+        "uTorrent",
+        "fdm",
+        "Weiyun.exe",
+        "Folx.exe",
+        "uTorrent.exe",
+        "aria2c",
+        "BitComet",
+        "Folx",
+        "DownloadService"
+      ]
+    }
+  ],
+  "version": 2
+}

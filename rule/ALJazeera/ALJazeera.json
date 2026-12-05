@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "aljazeera.com",
+        "srebrenica360.com",
+        "ajplus.net",
+        "sarajevopodopsadom.com",
+        "syhacked.com",
+        "aljazeera.net",
+        "palestineremix.com"
+      ]
+    }
+  ],
+  "version": 2
+}
