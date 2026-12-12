@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "dxy.cn",
+        "dxy.me",
+        "guanlannet.com",
+        "dxycdn.com",
+        "0dxy.cn",
+        "pubmed.cn",
+        "dxyer.com",
+        "dxyer.cn",
+        "crou.cn",
+        "jobmd.cn",
+        "linkmed.com.cn",
+        "mdnews.cn",
+        "biomart.cn",
+        "dxy.net",
+        "dxy.com",
+        "centerwatch.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

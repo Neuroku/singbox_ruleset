@@ -1,0 +1,41 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "thinkcloudlab.com",
+        "juhuiwan.com",
+        "zhiliaowenda.com.cn",
+        "lx.run",
+        "lxzjjt.com",
+        "thinkpad.com",
+        "lenovomm.com",
+        "lenovogame.com",
+        "zui.com",
+        "jhwan.com.cn",
+        "lenovo.com.cn",
+        "zuk.com.cn",
+        "lenovo.cn",
+        "lxzjjt.cn",
+        "zuk.com",
+        "surepush.cn",
+        "cftsupport.com",
+        "lenovovip.com.cn",
+        "lx.pub",
+        "blurdev.com",
+        "zui.cn",
+        "zuk.cn",
+        "fm365.com",
+        "lenovo.com",
+        "juhuiwan.net",
+        "lenovocloudos.com",
+        "juhuiwan.com.cn",
+        "idea123.cn",
+        "ileapcloud.com",
+        "lenovomm.cn",
+        "lenovoeservice.com",
+        "lenauth.com"
+      ]
+    }
+  ],
+  "version": 2
+}

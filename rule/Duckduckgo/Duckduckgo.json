@@ -1,0 +1,52 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "duckgo.com",
+        "duckduckhack.com",
+        "duckduckgo.dk",
+        "duckduckgo.mx",
+        "duckduckgo.com.tw",
+        "duckduckco.de",
+        "fixtracking.com",
+        "duck.co",
+        "duckduckgo.co.uk",
+        "privatebrowsingmyths.com",
+        "duck.com",
+        "duckduckgo.com",
+        "ddh.gg",
+        "hacksear.ch",
+        "duckside.com",
+        "ddg.co",
+        "duckduckgo.co",
+        "goduckgo.com",
+        "duckduckgo.org",
+        "dukgo.com",
+        "duckduckgo.in",
+        "duckduckgo.jp",
+        "ddg.gg",
+        "duckduckgo.ca",
+        "dgg.gg",
+        "duckduckgo.uk",
+        "ducksear.ch",
+        "privacysimplified.com",
+        "spreadprivacy.com",
+        "duckduckco.com",
+        "duckduckgo.com.mx",
+        "duckduckgo.de",
+        "dontbubble.us",
+        "duckduckgo.pl",
+        "cometotheduckside.com",
+        "duckduckgo.ke",
+        "enteentegeh.de",
+        "duckduckgo.nl",
+        "donttrack.us",
+        "cispaletter.com",
+        "justduckit.com",
+        "duckduckgo.sg",
+        "cispaletter.org"
+      ]
+    }
+  ],
+  "version": 2
+}

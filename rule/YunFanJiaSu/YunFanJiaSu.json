@@ -1,0 +1,41 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "yfdns.net",
+        "yflive.cn",
+        "yunfandns.com",
+        "yfcalc.com",
+        "yfp2p.net",
+        "cdndns2.cn",
+        "yfcloud.io",
+        "yunfancdn.cn",
+        "yunfandns.cn",
+        "yfcache.cn",
+        "mogengyun.cn",
+        "yunfancdn.net",
+        "cdnnodedns.cn",
+        "mogengyun.com",
+        "wertalk.com",
+        "yfcdn.net",
+        "yfdns.cn",
+        "mogecloud.cn",
+        "yfcloud.com",
+        "yunfancdn.com.cn",
+        "yfscdn.net",
+        "mogecloud.net",
+        "yfcache.com",
+        "yfcdn.cn",
+        "mogecloud.com",
+        "yunfancdn.com",
+        "yfcloud.work",
+        "yfdts.net",
+        "mogengyun.net",
+        "yflive.net",
+        "yfscdn.com",
+        "cdndns2.net"
+      ]
+    }
+  ],
+  "version": 2
+}

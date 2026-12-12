@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "qingxuetang.com",
+        "xmcdn.com",
+        "soundconch.com",
+        "tableauxmly.com",
+        "ximalaya.tv",
+        "zhishinn.com",
+        "9nali.com",
+        "himalaya.cool",
+        "zhishiu.com",
+        "ximalaya.com",
+        "zhishiv.com",
+        "ximalayadata.com",
+        "himalaya.com",
+        "ximalaya.fm",
+        "zhishif.com",
+        "conchdate.com",
+        "xima.tv"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "logicool.co.jp",
+        "logi.com",
+        "worldsfastestgamer.net",
+        "logitech.com",
+        "logicoolg.com",
+        "logitech.fr",
+        "logitechg.fr",
+        "logitechg.com",
+        "logitech.biz"
+      ]
+    }
+  ],
+  "version": 2
+}

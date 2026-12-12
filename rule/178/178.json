@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "psnine.com",
+        "dospy.com",
+        "tgbusdata.cn",
+        "bjyueshenzj.com",
+        "766app.com",
+        "178.net",
+        "carry6.cn",
+        "178.com",
+        "xyous.com",
+        "ngabbs.com",
+        "tgbus.com",
+        "bigccq.cn",
+        "carry6.net",
+        "a9vg.com",
+        "stargame.com",
+        "766test.com",
+        "ngacn.cc",
+        "766er.com",
+        "carry6.com",
+        "766.com",
+        "nga.wiki",
+        "nga.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "qobuz.com",
+        "qobuz.ch",
+        "quobuz.com",
+        "qobuz.fr",
+        "qobuz.be",
+        "qobuz.de",
+        "qobuz.hk",
+        "qobuz.info",
+        "cobuz.fr",
+        "qobuz.it",
+        "qobuz.tv",
+        "static-qobuz.com",
+        "qobuz.fi",
+        "cobeuz.fr",
+        "qobuz.pl",
+        "qobuz.lt",
+        "cobuzz.fr",
+        "qobuz.gr",
+        "qobuz.ro",
+        "qobuz.eu",
+        "qobuz.co.uk",
+        "kobuz.fr",
+        "qobuz.at",
+        "qobuz.lu",
+        "qobuz.ca",
+        "qobuz.se",
+        "qobuz.net",
+        "qobuz.us",
+        "qobuz.biz",
+        "qobuz.org",
+        "quobuz.fr"
+      ],
+      "ip_cidr": [
+        "52.211.1.180/32",
+        "99.81.97.56/32"
+      ]
+    }
+  ],
+  "version": 2
+}

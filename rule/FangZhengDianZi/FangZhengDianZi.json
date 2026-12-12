@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "w2press.cn",
+        "founderss.cn",
+        "founderfx.cn",
+        "fzdzyun.cn",
+        "fzdzyun.com",
+        "fzdzyun.com.cn",
+        "newaircloud.com",
+        "wisestcloud.com",
+        "fzyun.cn",
+        "cloudpub.cn",
+        "study-cloud.cn",
+        "foundertype.com",
+        "fzyun.net",
+        "xiezixiansheng.com",
+        "founder.com.cn",
+        "cloudpress.cn",
+        "founderfx.com.cn",
+        "fangzhengshufa.com",
+        "study-cloud.com"
+      ]
+    }
+  ],
+  "version": 2
+}

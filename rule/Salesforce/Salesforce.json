@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "salesforce.org",
+        "force.com",
+        "herokucdn.com",
+        "trailhead.com",
+        "heroku.com",
+        "sfdcstatic.com",
+        "sfdcdigital.com",
+        "tableau.com",
+        "herokuapp.com",
+        "trailblazer.me",
+        "salesforceliveagent.com",
+        "mulesoft.com",
+        "salesforce.com"
+      ]
+    }
+  ],
+  "version": 2
+}

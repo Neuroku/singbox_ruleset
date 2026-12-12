@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "animedao-tv.com",
+        "vrv.co",
+        "gogoanime.vc",
+        "9anime.to",
+        "gogocdn.net",
+        "9anime.id",
+        "9anime.cz",
+        "hidive.com",
+        "crunchyroll.com",
+        "gogo-load.com",
+        "funimation.com",
+        "9anime.ws",
+        "gogoanime.wiki"
+      ]
+    }
+  ],
+  "version": 2
+}
