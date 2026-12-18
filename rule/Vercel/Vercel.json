@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "zeit-world.co.uk",
+        "now.sh",
+        "vercel-status.com",
+        "static.fun",
+        "vercel.sh",
+        "err.sh",
+        "turborepo.org",
+        "vercel.blog",
+        "zeit.co",
+        "vercel.link",
+        "nextjs.org",
+        "vercel.pub",
+        "zeitworld.com",
+        "vercel.store",
+        "zeit-world.org",
+        "vercel-analytics.com",
+        "vercel.events",
+        "vercel.com",
+        "title.sh",
+        "vercel-insights.com",
+        "vercel.app",
+        "hyper.is",
+        "vercel-dns.com",
+        "zeit-world.net",
+        "zeit.sh",
+        "vercel.live",
+        "zeit-world.com"
+      ]
+    }
+  ],
+  "version": 2
+}

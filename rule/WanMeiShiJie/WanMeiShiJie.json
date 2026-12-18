@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "pwrdoverseas.com",
+        "pwrdoverseagame.com",
+        "wanmei.com",
+        "counter-strike.com.cn",
+        "csgo.com.cn",
+        "counter-strike.cn",
+        "wmwm.com",
+        "wmupd.com",
+        "wmupd.com.cn",
+        "laohu.com",
+        "wanmei.net"
+      ]
+    }
+  ],
+  "version": 2
+}

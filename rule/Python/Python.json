@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "pypi.org",
+        "pypi.io",
+        "pycon.org",
+        "python.org",
+        "pypa.io",
+        "pythonhosted.org"
+      ]
+    }
+  ],
+  "version": 2
+}

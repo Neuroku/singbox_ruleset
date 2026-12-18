@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "redditmedia.com",
+        "redd.it",
+        "redditmail.com",
+        "reddituploads.com",
+        "reddit.com",
+        "reddituploads.com.cdn-cf.behance.net",
+        "reddituploads.com.cdn-cf.dropbox.com",
+        "redditstatic.com"
+      ]
+    }
+  ],
+  "version": 2
+}

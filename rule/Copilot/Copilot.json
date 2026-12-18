@@ -1,0 +1,64 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "www.bing.com",
+        "odc.officeapps.live.com",
+        "assets.msn.com",
+        "openaicomproductionae4b.blob.core.windows.net",
+        "chat.openai.com.cdn.cloudflare.net",
+        "r.bing.com",
+        "browser-intake-datadoghq.com",
+        "openai-api.arkoselabs.com",
+        "static.cloudflareinsights.com",
+        "api.msn.com",
+        "self.events.data.microsoft.com",
+        "location.microsoft.com",
+        "gateway.bingviz.microsoft.net",
+        "copilot.microsoft.com",
+        "gateway.bingviz.microsoftapp.net",
+        "sydney.bing.com",
+        "api.statsig.com",
+        "production-openaicom-storage.azureedge.net",
+        "in.appcenter.ms",
+        "services.bingapis.com"
+      ],
+      "domain_keyword": [
+        "openaicom-api"
+      ],
+      "domain_suffix": [
+        "segment.io",
+        "events.statsigapi.net",
+        "chatgpt.livekit.cloud",
+        "api.microsoftapp.net",
+        "intercomcdn.com",
+        "challenges.cloudflare.com",
+        "bing-shopping.microsoft-falcon.io",
+        "client-api.arkoselabs.com",
+        "oaistatic.com",
+        "openaiapi-site.azureedge.net",
+        "oaiusercontent.com",
+        "openaicom.imgix.net",
+        "algolia.net",
+        "turn.livekit.cloud",
+        "host.livekit.cloud",
+        "edgeservices.bing.com",
+        "openai.com",
+        "featuregates.org",
+        "identrust.com",
+        "launchdarkly.com",
+        "observeit.net",
+        "sentry.io",
+        "intercom.io",
+        "stripe.com",
+        "auth0.com",
+        "chatgpt.com"
+      ],
+      "ip_cidr": [
+        "64.23.132.171/32",
+        "24.199.123.28/32"
+      ]
+    }
+  ],
+  "version": 2
+}

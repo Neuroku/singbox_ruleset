@@ -1,0 +1,24 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "s-rewards.hk",
+        "homephoneplus.com",
+        "smartonesolutions.com.hk",
+        "sahabatsetiasmartone.com",
+        "smartone.com",
+        "hkcircleapp.com",
+        "smartoneholdings.com",
+        "valuegb.com",
+        "healthreach.hk",
+        "s-cashonmobile.com",
+        "smartonesolutions.hk",
+        "ip73.com",
+        "wise-research.com",
+        "smartonerobotics.com",
+        "barkadahansasmartone.com"
+      ]
+    }
+  ],
+  "version": 2
+}

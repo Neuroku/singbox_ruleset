@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "olatop.cn",
+        "eka.cn",
+        "1010-0000.com",
+        "mingyuanfund.com",
+        "pinganventures.com",
+        "pingan.com.cn",
+        "yiqianbao.net",
+        "olatop.com",
+        "4008824365.com",
+        "1qianbao.net",
+        "1qianbao.com",
+        "ekapay.cn",
+        "18ebank.com",
+        "4008880999.net",
+        "pinganonline.com.cn",
+        "yqbimg.net",
+        "4008000000.com",
+        "yqb.com",
+        "pingan.com.hk",
+        "yiqianbao.com.cn",
+        "1qianbao.cn",
+        "pingan.com",
+        "yqbimg.com",
+        "olatop.net",
+        "4008880999.cn",
+        "1qianbao.com.cn",
+        "4008880999.com"
+      ]
+    }
+  ],
+  "version": 2
+}

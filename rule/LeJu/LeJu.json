@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "xhwhouse.cn",
+        "fangdudu.com",
+        "xhaiwai.com",
+        "91leju.net",
+        "ileju.cn",
+        "ljimg.com",
+        "dichan.com",
+        "sousea.com",
+        "leju.cn",
+        "ileju.com",
+        "leju.com",
+        "91leju.cn",
+        "91leju.com.cn",
+        "dichan.net",
+        "xhwhouse.com",
+        "houseimg.com",
+        "yiqisooimg.com",
+        "esfimg.com",
+        "jiajuimg.com",
+        "quanup.com"
+      ]
+    }
+  ],
+  "version": 2
+}

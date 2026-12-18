@@ -1,0 +1,42 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "lastfm-img2.akamaized.net",
+        "last.us11.list-manage.com"
+      ],
+      "domain_suffix": [
+        "bvuno.tk",
+        "audioscrobbler.com",
+        "halkz.tk",
+        "oilofhaemony.com",
+        "lastfm.cn",
+        "rmohl.tk",
+        "bc9oa.tk",
+        "kn5ak.tk",
+        "tnjqk.tk",
+        "lastfm.freetls.fastly.net",
+        "itnnl.tk",
+        "pqqx2.tk",
+        "lastfm.de",
+        "fuckyeahtfx.com",
+        "jdw1v.tk",
+        "lastfm.es",
+        "ouchmonkey.com",
+        "wznka.tk",
+        "lastfm.eu",
+        "rfnva.tk",
+        "lastfm.pl",
+        "lastfmpresents.com",
+        "bbfc1.tk",
+        "lastfm.ph",
+        "last.fm",
+        "kwcnn.tk",
+        "cqyos.tk",
+        "lastfm.ru",
+        "mwrel.tk"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "hoyolab.com",
+        "honkaistarrail.com",
+        "hoyo.link",
+        "genshinimpact.com",
+        "honkaiimpact3.com",
+        "juequling.com",
+        "starrails.com",
+        "n0vadesktop.com",
+        "yuanshen.com",
+        "themisweeps.com",
+        "hoyoverse.com"
+      ]
+    }
+  ],
+  "version": 2
+}

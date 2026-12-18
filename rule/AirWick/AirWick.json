@@ -1,0 +1,49 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "airwick.sk",
+        "airwick.ru",
+        "airwick.at",
+        "airwick.si",
+        "airwick.se",
+        "airwick.pt",
+        "airwick.ca",
+        "airwick.ro",
+        "airwick.cl",
+        "airwick.dk",
+        "airwick.hr",
+        "airwick.fi",
+        "airwick.cz",
+        "airwick.es",
+        "airwick.it",
+        "vipoo.es",
+        "airwick.co.uk",
+        "airwick.hu",
+        "airwick.net",
+        "airwick.com.cn",
+        "airwick.com",
+        "airwick.pl",
+        "airwick.ie",
+        "airwick.co.in",
+        "airwick.no",
+        "airwick.us",
+        "airwick.com.br",
+        "airwick.com.mx",
+        "airwick.de",
+        "airwick.co.nz",
+        "airwick.tv",
+        "airwick.com.au",
+        "airwick.jp",
+        "airwick.co.za",
+        "airwick.ch",
+        "airwick.fr",
+        "airwick.be",
+        "airwick.nl",
+        "airwick.com.tr",
+        "airwickarabia.com"
+      ]
+    }
+  ],
+  "version": 2
+}

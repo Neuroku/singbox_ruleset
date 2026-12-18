@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "wiktionary.org",
+        "wikidata.org",
+        "mediawiki.org",
+        "wikivoyage.org",
+        "wikiquote.org",
+        "wikileaks.org",
+        "wikipedia.org",
+        "wikisource.org",
+        "wikimedia.org",
+        "wikinews.org",
+        "wikiversity.org",
+        "wikibooks.org"
+      ]
+    }
+  ],
+  "version": 2
+}
