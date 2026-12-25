@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "sf-saas.com",
+        "fslinker.com",
+        "sffix.cn",
+        "sf-express.com",
+        "sfair.com",
+        "sfbuy.com",
+        "sfcar.hk",
+        "sf-airlines.com",
+        "sf.cn",
+        "feng1.com",
+        "sf-tech.com.cn",
+        "sf-saas.com.cn",
+        "hbjia.net",
+        "sf-financial.com",
+        "sf-jf.com",
+        "rongechain.com",
+        "sfgy.org",
+        "sf-saas.cn",
+        "sf-cityrush.com",
+        "sf-intra-city.com"
+      ]
+    }
+  ],
+  "version": 2
+}

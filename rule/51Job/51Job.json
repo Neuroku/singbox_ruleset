@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "maketion.com",
+        "yingjiesheng.com",
+        "ibmcampus.com",
+        "wuyoudagong.com",
+        "yingjiesheng.net",
+        "yingjiesheng.org",
+        "51laiqiang.com",
+        "correlation-one.cn",
+        "xinghua.org.cn",
+        "51jobcdn.com",
+        "51miduoduo.com",
+        "zhiding.com.cn",
+        "51ideal.com",
+        "myyjs.com",
+        "51mdd.com",
+        "coolping.com",
+        "51job.com",
+        "51hr.com",
+        "51jingying.com"
+      ]
+    }
+  ],
+  "version": 2
+}

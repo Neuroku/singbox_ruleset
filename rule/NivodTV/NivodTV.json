@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "domain_keyword": [
+        "nivod"
+      ],
+      "domain_suffix": [
+        "vod360.net",
+        "mudvod.tv",
+        "nbyy.tv",
+        "nbys1.tv",
+        "newpppp.com",
+        "nbys.tv",
+        "biggggg.com"
+      ]
+    }
+  ],
+  "version": 2
+}

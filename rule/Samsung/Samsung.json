@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "galaxyappstore.com",
+        "galaxymobile.jp",
+        "samsung.com",
+        "samsungdm.com",
+        "samsungqbe.com",
+        "anrdoezrs.net",
+        "knoxemm.com",
+        "samsungknox.com",
+        "samsunggalaxyfriends.com",
+        "samsungapps.com",
+        "samsungeshop.com.cn",
+        "game-platform.net",
+        "samsungcloud.com"
+      ]
+    }
+  ],
+  "version": 2
+}

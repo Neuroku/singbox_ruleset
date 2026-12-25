@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "myshopify.com",
+        "shop.app",
+        "shopifysvc.com",
+        "shopifycdn.com",
+        "shopify.com",
+        "shopifycloud.com",
+        "shopify.dev",
+        "shopifystatus.com"
+      ]
+    }
+  ],
+  "version": 2
+}

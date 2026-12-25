@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "pptvimg.com",
+        "bkrent.cn",
+        "kidkk.cn",
+        "kidsn.cn",
+        "g1d.net",
+        "pplive.cn",
+        "pptvdata.com",
+        "pptvyun.com",
+        "jiwunote.com.cn",
+        "pplive.com",
+        "kidpp.cn",
+        "snrent.cn",
+        "synacast.com",
+        "iptv.com.cn",
+        "pptv.com",
+        "pplive.net",
+        "pptvnet.com",
+        "pplive.com.cn",
+        "kidyy.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

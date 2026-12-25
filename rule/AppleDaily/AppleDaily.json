@@ -1,0 +1,41 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "nextmedia.com",
+        "nextwork.com.hk",
+        "nxtdig.com.tw",
+        "nextwork.tw",
+        "applehealth.com.hk",
+        "nextfilm.com.hk",
+        "twnextdigital.com",
+        "appledaily.hk",
+        "eracom.com.tw",
+        "nextplus.com.hk",
+        "nextwork.hk",
+        "appledaily.com.tw",
+        "nextmag.com.tw",
+        "nextmedia.com.tw",
+        "nextwork.com.tw",
+        "nextmgz.com",
+        "deluxe.com.hk",
+        "atnext.com",
+        "tomonews.net",
+        "nxtdig.com.hk",
+        "sharpdaily.tw",
+        "privilege.tw",
+        "appledaily.com",
+        "bestmallawards.com",
+        "privilege.hk",
+        "appledaily.com.hk",
+        "nextdigital.com.hk",
+        "nextdigital.com.tw",
+        "nexttv.com.tw",
+        "next.hk",
+        "omoplanet.com",
+        "applefruity.com"
+      ]
+    }
+  ],
+  "version": 2
+}

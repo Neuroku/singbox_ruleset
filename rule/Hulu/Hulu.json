@@ -1,0 +1,74 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "live-mediashield-ava-hulustream-com.akamaized.net"
+      ],
+      "domain_suffix": [
+        "huluad.com",
+        "hulunet.com",
+        "huloo.cc",
+        "huloo.tv",
+        "hulu.us",
+        "hulugans.com",
+        "hulu.jp",
+        "hulunetwork.com",
+        "huluplus.com",
+        "hulupremium.com",
+        "huluasks.com",
+        "hulu.com",
+        "huluaction.com",
+        "prod.hjholdings.tv",
+        "wwwhuluplus.com",
+        "cws-hulu.conviva.com",
+        "hu1u.com",
+        "thehulubraintrust.com",
+        "freehulu.com",
+        "yb.uncn.jp",
+        "huluinstantmessenger.com",
+        "payhulu.com",
+        "hulu.hb.omtrdc.net",
+        "hulufree.com",
+        "huluspain.com",
+        "hulustream.com",
+        "hulurussia.com",
+        "findyourlimits.com",
+        "myhulu.com",
+        "streaks.jp",
+        "huluqa.com",
+        "originalhulu.com",
+        "huluim.com",
+        "hulugermany.com",
+        "hooloo.tv",
+        "huluusa.com",
+        "hoolu.com",
+        "mushymush.tv",
+        "joinmaidez.com",
+        "hjholdings.jp",
+        "assetshuluimcom-a.akamaihd.net",
+        "hulucall.com",
+        "112263.com",
+        "happyon.jp",
+        "huluteam.com",
+        "hoolu.tv",
+        "hulutv.com",
+        "hulugo.com",
+        "hulusports.com",
+        "hulupurchase.com",
+        "huluitaly.com",
+        "huluapp.com",
+        "hulu.tv",
+        "callhulu.com",
+        "hulu.playback.edge.bamgrid.com",
+        "hulu.sc.omtrdc.net",
+        "registerhulu.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.hulu.plus"
+      ]
+    }
+  ],
+  "version": 2
+}

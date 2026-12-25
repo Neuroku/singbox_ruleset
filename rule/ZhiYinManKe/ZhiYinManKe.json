@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "mkpush.com",
+        "mkzhan.com.cn",
+        "zymk.cn",
+        "mkzhan.net",
+        "xiaomingtaiji.com.cn",
+        "mkzcdn.com",
+        "xiaomingtaiji.com",
+        "mkzhan.com",
+        "xiaomingtaiji.net",
+        "zymkcdn.com",
+        "xiaoshuohui.com.cn",
+        "xiaomingtaiji.cc",
+        "mkzhan.cn",
+        "xiaomingtaiji.cn",
+        "51kanmanhua.com",
+        "mkdata.top",
+        "xiaoshuohui.net"
+      ]
+    }
+  ],
+  "version": 2
+}

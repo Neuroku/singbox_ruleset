@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "theclub.com.hk",
+        "viu.com",
+        "hkcsl.com",
+        "now.com",
+        "esmarthealth.com",
+        "1010.com.hk",
+        "d1k2us671qcoau.cloudfront.net",
+        "hkteducation.com",
+        "pccwsolutions.com",
+        "hkt-eye.com",
+        "now-ashare.com",
+        "nowe.hk",
+        "hkt-enterprise.com",
+        "hkt.com",
+        "now-tv.com",
+        "uhub.com",
+        "moov.hk",
+        "pccw.com",
+        "pccwglobal.com",
+        "now.com.hk",
+        "dfp6rglgjqszk.cloudfront.net",
+        "nowe.com",
+        "hktpremier.com",
+        "netvigator.com",
+        "hktshop.com"
+      ]
+    }
+  ],
+  "version": 2
+}

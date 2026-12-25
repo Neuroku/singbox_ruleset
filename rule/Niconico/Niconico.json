@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "nicovideo.jp",
+        "nicodic.jp",
+        "nicoseiga.jp",
+        "simg.jp",
+        "niconico.com",
+        "nicomanga.jp",
+        "nimg.jp",
+        "dmc.nico",
+        "socdm.com"
+      ]
+    }
+  ],
+  "version": 2
+}

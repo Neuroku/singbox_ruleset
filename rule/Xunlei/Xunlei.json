@@ -1,0 +1,46 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "xunlei.net",
+        "kuaipan.cn",
+        "neoimaging.cn",
+        "newvr.com",
+        "thundercdn.com",
+        "xbase.cloud",
+        "xcloudbase.com",
+        "xunlei.com",
+        "xbase.xyz",
+        "kankan.com",
+        "thunderurl.com",
+        "xlisp.net",
+        "xlpan.com",
+        "szxlxzb.com",
+        "88cdn.com",
+        "geilijiasu.net",
+        "geilijiasu.com",
+        "xunlei.cn",
+        "n0808.com",
+        "sjzhushou.com",
+        "gigaget.com",
+        "fontong.com",
+        "155.com",
+        "2sonar.com",
+        "sandai.net",
+        "8uri.cn",
+        "p2cdn.com",
+        "falconalliance.cn",
+        "00cdn.com",
+        "xlyouxi.net",
+        "kanimg.com"
+      ]
+    },
+    {
+      "process_name": [
+        "Thunder.exe",
+        "Thunder"
+      ]
+    }
+  ],
+  "version": 2
+}
