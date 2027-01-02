@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "xworld.net.cn",
+        "mediaforce.cn",
+        "marimall.cn",
+        "bfdcdn.com",
+        "blingoffice.com",
+        "pdeepmatrix.com",
+        "baifendian.com",
+        "pertalk.cn",
+        "bfdcloud.com",
+        "percent.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

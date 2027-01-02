@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "move-free.net",
+        "movefree.cn",
+        "schiffvitamins.com",
+        "movefrees.com",
+        "movefreerewards.com",
+        "movefreeoffers.com",
+        "keepmovingwithmovefree.com"
+      ]
+    }
+  ],
+  "version": 2
+}

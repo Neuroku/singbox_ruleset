@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "jikejia.cn",
+        "aifang.com",
+        "anjuke.com",
+        "ajkinclude.com",
+        "aifcdn.com",
+        "anjukestatic.com",
+        "anjuke.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

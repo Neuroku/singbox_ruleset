@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "cnn.io",
+        "cnnmoney.ch",
+        "cnnlabs.com",
+        "cnnarabic.com",
+        "cnn.com",
+        "cnn.it"
+      ]
+    }
+  ],
+  "version": 2
+}

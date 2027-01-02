@@ -1,0 +1,42 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "chaoxingv.com",
+        "5read.com",
+        "superlib.com",
+        "ssreader.cn",
+        "xuexi365.net",
+        "ssreader.com.cn",
+        "ssvideo.cn",
+        "mti100.com",
+        "sslibrary.com",
+        "aichaoxing.com",
+        "uonline-sh.com",
+        "sslawy.com",
+        "xxtmail.com",
+        "uonline-sh.net",
+        "zaifan.com.cn",
+        "zaifan.com",
+        "chaoxing.cc",
+        "hongbo100.com",
+        "cxbiji.com",
+        "lnlib.net",
+        "xuexi365.com.cn",
+        "chaoxing.com",
+        "superlib.net",
+        "ylike.net",
+        "jikeiot.cloud",
+        "study360.com.cn",
+        "ssvideo.com.cn",
+        "nihaorwanda.cn",
+        "mndqlib.net",
+        "zhihang100.com",
+        "xuexi365.com",
+        "16q.cn",
+        "nihaoafrica.org"
+      ]
+    }
+  ],
+  "version": 2
+}
